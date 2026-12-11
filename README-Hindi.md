@@ -25,6 +25,30 @@ hai, kyunki dono panel ek hi server par hain.
 6. Website kholo, phir usi link ke aage `/admin` lagakar Admin Panel kholo,
    apna password dalo, aur app tabs mein apne asli APK download links dal kar Save kar do.
 
+## Theme fix ke baad dobara upload (re-upload)
+
+Agar website pehle se GitHub/Render par live hai aur sirf naya theme wala code
+lagana hai, to poora setup dobara mat karo. Bas ye karo:
+
+1. Is nayi zip ko phone/computer par kholo (extract karo).
+2. GitHub par apna `sahil-mods` repository kholo.
+3. **Add file → Upload files** dabao aur zip ke andar wali saari files
+   (khaas karke `server.js`) wahan dal do — GitHub purani files ko nayi
+   files se replace kar dega. Zip file khud upload mat karna, andar ki
+   files upload karni hain.
+4. Neeche **Commit changes** dabao.
+5. Render apne aap naya version deploy karega (2–5 minute). Kuch aur
+   dabane ki zaroorat nahi hai.
+6. Phir apna Render wala link kholo — naya sky-blue glass theme dikhega.
+   Purana page dikhe to link ko naye tab mein kholo ya refresh karo.
+7. `/admin` kholkar wahi purana password dalo jo Render mein
+   `ADMIN_PASSWORD` mein set hai — password waisa hi rahega, badalna
+   nahi padega.
+
+Dhyan dein: free Render par redeploy ke baad settings (`data.json`) aur
+upload kiye hue logo reset ho sakte hain. Aisa ho to `/admin` mein jaakar
+logo aur app download links dobara dal kar Save kar do.
+
 ## Roz ka use
 
 - Logo / naam / link badalna ho to `/admin` kholo, badlo, **Save** dabao.
