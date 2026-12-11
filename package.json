@@ -1,0 +1,8 @@
+{
+  "name": "sahil-mods-hosting",
+  "version": "1.0.0",
+  "description": "SAHIL MODS sky-blue download website with real-time admin panel",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
